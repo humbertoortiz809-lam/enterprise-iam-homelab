@@ -38,4 +38,13 @@ Confirmed the following group memberships:
 
 ## Implementation Screenshots
 
-Configuration and verification screenshots will be added to this section.
+### Figure 1 - Departmental OU and User Provisioning
+
+Finance organizational unit containing the provisioned user account and departmental security group.
+<img width="941" height="418" alt="finance-ou" src="https://github.com/user-attachments/assets/5b54d7e6-8946-488e-aec6-732b7abe2bc3" />
+
+### Figure 2 - Security Group Membership Verification
+
+Verified that James Wilson was successfully assigned to the SG_Finance security group using the Members tab in Active Directory Users and Computers.
+<img width="939" height="501" alt="finance-group-membership" src="https://github.com/user-attachments/assets/7770a1ef-89b5-4c6f-b04b-555c2141e9c4" />
+
