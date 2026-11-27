@@ -16,7 +16,7 @@ The purpose of this project is to gain hands-on experience with enterprise ident
 | Hypervisor | VMware Workstation Pro |
 | Domain Controller | Windows Server 2022 |
 | Client Workstations | 4 Windows 11 Pro VMs |
-| Domain | CORP.local |
+| Domain | corp.home.arpa |
 | Network | VMware NAT |
 
 ## Current Implementation
