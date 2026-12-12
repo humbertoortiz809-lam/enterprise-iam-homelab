@@ -60,4 +60,5 @@ Domain password and account lockout policies verified through PowerShell.
 
 **Figure 6 – Account Lockout Enforcement**
 Account lockout enforcement verified on CLIENT01.
-<img width="424" height="416" alt="phase3-account-lockout-aduc" src="https://github.com/user-attachments/assets/25220641-d0d4-47d6-b164-2222dcd192df" />
+<img width="623" height="454" alt="phase3-account-lockout-client" src="https://github.com/user-attachments/assets/d4a89e1e-60a0-41fc-9421-72b4b4eb7c95" />
+
